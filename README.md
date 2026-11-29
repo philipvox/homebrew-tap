@@ -3,8 +3,12 @@
 Homebrew recipes for Philip Glenn's apps.
 
 ```bash
+brew tap philipvox/tap
+brew trust philipvox/tap
 brew install --cask philipvox/tap/safari-sidekick
 ```
+
+Homebrew asks you to trust recipes from taps outside its own collection, which is what the second line does.
 
 | Cask | What it is |
 |---|---|
